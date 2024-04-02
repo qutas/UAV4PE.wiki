@@ -1,2 +1,3 @@
-This page attempts to list and link the growing literature in the field of Autonomous Mission Planning and biosignature image Detection for Planetary Exploration with Drones.
+This page lists and links the growing literature regarding Autonomous Mission Planning and biosignature image Detection for Planetary Exploration with Drones.
 
+This page actively extends the literature stated on [A Review of Current Approaches for UAV Autonomous Mission Planning for Mars Biosignatures Detection](https://www.researchgate.net/publication/340376113_A_Review_of_Current_Approaches_for_UAV_Autonomous_Mission_Planning_for_Mars_Biosignatures_Detection) and the thesis (coming soon). If you find resources or references relevant to this field please don't hesitate to contact us through [Issues](https://github.com/qutas/UAV4PE/issues) with the link to be added, or feel free to add it yourself and submit a pull request.  
